@@ -43,11 +43,16 @@ En la modalidad de la ruleta, veríamos la ruleta donde van saliendo el color ga
 - Crear un sistema con token.
 - Crear API
 - Inteligencia Artificial
-- Crear un sistema de puntaje. (Dependiendo de que modalidad se ganara más o menos, ya que en la ruleta se reparte entre los ganadores)
-- Implementar un sistema de compra, con los puntos.
+- Crear un sistema de puntos. (Dependiendo de que modalidad se ganara más o menos, ya que en la ruleta se reparte entre los ganadores)
+- Implementar un sistema de compra.
+- Las partidas serán de un máximo de 3 jugadores.
 
 **FRONTEND:**
-- Maquetación de la home y tienda.
-- Maquetación de la ruleta.
-- Maquetación del blackjack.
-- Rankings generales por partida.
+* Maquetación de todas las pantallas.
+* El usuario para jugar tendrá que estar logeado.
+* Una vez logeado, podrá acceder a todas partes de la app, utilizando el token adquirido al iniciar sesion. ( Ajustes, Ruleta, BlackJack, Tienda )
+* En ambas modalidades a la hora de entrar en una partida, saldrá una lista de todas las salas, con una pequeña información para que el usuario sepa se esta completa o no.
+* Una vez entre, en una de las modalidades, sea cual sea la modalidad, tendrá que esperar a que se haya acabado la ronda, en caso de que no haya empezado podrá jugar ya.
+* El usuario será informado en todo momento de cuantos créditos tiene. Una vez se le hayan acabado, no podrá apostar hasta conseguir más.
+* En todo momento se puede salir de la modalidad, siempre y cuando haya acabado el turno. Sino los créditos apostados serán perdidos.
+* Todos los créditos obtenidos pueden ser canjeados por obsequios en la tienda. O bien guardados para obtener
