@@ -29,17 +29,17 @@ En la modalidad de la ruleta, veríamos la ruleta donde van saliendo el color ga
 En esta modalidad el usuario tendrá 1 minuto para poder apostar , cuando el tiempo se acabe se cerrará la mesa de apuestas y la ruleta comenzará a girar .Las opciones que el usuario tiene para apostar son : 
 
 
--**Color** -> El usuario apostara a uno de los dos colores que hay , Recompensa : 1:1 (Conseguira la misma cantidad que ha apostado, ej: Apuesto 1 al rojo y consigo en total 2 , la ficha apostada y mi recompensa)
+- **Color** -> El usuario apostara a uno de los dos colores que hay , Recompensa : 1:1 (Conseguira la misma cantidad que ha apostado, ej: Apuesto 1 al rojo y consigo en total 2 , la ficha apostada y mi recompensa)
 
--**Par o impar**-> Dependiendo de si el numero que salga es par o impar , Recompensa : 1:1 
+- **Par o impar**-> Dependiendo de si el numero que salga es par o impar , Recompensa : 1:1 
 
-**1-18 , 19-36 **-> El usuario apostara a un numero entre el 1 y el 18 o el 19 y el 36. Recompensa : 1:1 
+- **1-18,19-36** -> El usuario apostara a un numero entre el 1 y el 18 o el 19 y el 36. Recompensa : 1:1 
 
-**Docena** -> El usuario apostara a 1 de las 3 docenas que hay , ej : 1a docena del 1 al 12 ... Recompensa : 1:2 (Si apuesta 1 credito recebiras 3 , tu fichas y 2 mas de recompensa).
+- **Docena** -> El usuario apostara a 1 de las 3 docenas que hay , ej : 1a docena del 1 al 12 ... Recompensa : 1:2 (Si apuesta 1 credito recebiras 3 , tu fichas y 2 mas de recompensa).
 
-**Columnas** -> El usuario apostara a 1 de las 3 columnas que hay . Recompensa : 1:2
+- **Columnas** -> El usuario apostara a 1 de las 3 columnas que hay . Recompensa : 1:2
 
-**Numero** -> El usuario apostara a uno de los numeros que hay . Recompensa : 1:35 ( Apuestas 1 fichas y te llevas 35 mas la apostada)
+- **Numero** -> El usuario apostara a uno de los numeros que hay . Recompensa : 1:35 ( Apuestas 1 fichas y te llevas 35 mas la apostada)
 
 **Reglas:** 
 * Apuestas a linea, calle, esquina o semipleno, no son permitidos.
