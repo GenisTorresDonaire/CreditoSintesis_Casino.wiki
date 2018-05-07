@@ -36,10 +36,18 @@ En la modalidad de la ruleta, veríamos la ruleta donde van saliendo el color ga
 
 
 ### Especificaciones:
-- Crear sistema de login y registro.
-- Crear base de datos.
+
+**BACKEND:**
+- Crear BBDD
+- Crear sistema de Login y Registro
 - Crear un sistema con token.
+- Crear API
+- Inteligencia Artificial
 - Crear un sistema de puntaje. (Dependiendo de que modalidad se ganara más o menos, ya que en la ruleta se reparte entre los ganadores)
 - Implementar un sistema de compra, con los puntos.
-- Pantalla de la ruleta, donde seguramente implementaremos socket IO, o bien se mostrara al final de cada turno cuanta gente ha votado cada color.
-- Pantalla de blackjack , el ranking con los usuarios que mas puntos se han llevado en esa tirada.
+
+**FRONTEND:**
+- Maquetación de la home y tienda.
+- Maquetación de la ruleta.
+- Maquetación del blackjack.
+- Rankings generales por partida.
