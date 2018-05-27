@@ -2,7 +2,7 @@
 **Rutas:**
 * **Route /login/{usuario}/{password}:** Se encarga de comprobar si el usuario y password son correctos.
 
-
+***
 # Ruleta
 * **Route /creditos/{token}:** Obtención de los creditos del usuario.
 * **Route /entrar_room/{id_ruleta}/{token}:** Comprobación de que en la sala cabe alguno mas, si es así el usuario podrá entrar.
@@ -15,3 +15,10 @@
 * **Route /color_usuario/{id_partida}:** Devuelve un listado de todos los usuarios con el id y color.
 * **Route /ultimos_diez_numeros/{id_partida}:** Envia los ultimos 10 numeros premiados de esa partida.
 * **Route /ganancias/{id_partida}/{numeroGanador}:** Calculo de las ganancias una vez el numero ha salido.
+
+***
+# Black Jack
+* **Route :** 
+* **Route :** 
+* **Route :** 
+
