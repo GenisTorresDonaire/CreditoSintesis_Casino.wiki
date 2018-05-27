@@ -11,3 +11,5 @@
 * **Route /salas_ruleta:** Devuelve todas las salas con su información especifica.
 * **Route /printar_apuestas/{id_partida}:** Envia todas las apuestas que hay en ese momento en la partida y ronda actual.
 * **Route /color_usuario/{id_partida}:** Devuelve un listado de todos los usuarios con el id y color.
+* **Route /ultimos_diez_numeros/{id_partida}:** Envia los ultimos 10 numeros premiados de esa partida.
+* **Route /ganancias/{id_partida}/{numeroGanador}:** Calculo de las ganancias una vez el numero ha salido.
