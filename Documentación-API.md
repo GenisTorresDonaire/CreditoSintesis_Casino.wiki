@@ -1,5 +1,4 @@
 # Usuario
-**Rutas:**
 * **Route /login/{usuario}/{password}:** Se encarga de comprobar si el usuario y password son correctos.
 * **Route /creditos/{token}:** Obtención de los créditos del usuario.
 
