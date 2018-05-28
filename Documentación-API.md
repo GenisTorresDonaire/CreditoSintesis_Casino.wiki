@@ -17,7 +17,8 @@
 
 ***
 # Black Jack
-* **Route : /entrar_room_bj/{id_partida}/{token}:** Mete al usuario en una room de blackjack .
+* **Route : /crearBlackjack** Creo partidas.
+* **Route : //crearBaraja:** Crea las barajas para las partidas creadas.
 * **Route : /salas_bj:** Muestra las salas de blackjack .
 * **Route : /repartir/{id_blackjack}:** Reparto 2 cartas a los jugadores que están en la partida .
 * **Route : /contarPuntos/{id_blackjack}:** Cuento los puntos de todos los jugadores que están en la partida.
@@ -25,7 +26,7 @@
 * **Route : /pasa/{id_blackjack}/{token}/{ronda}:** El usuario pasa y le aumento una ronda .
 * **Route : /listaJugadores/{id_blackjack}/{ronda}:** Una lista de ids de los usuarios de esa sala .
 * **Route : /pide/{id_blackjack}/{token}/{ronda}:** Le reparto una carta más al usuario .
-* **Route : /dobla/{id_blackjack}/{token}/{rondaJugador}:** Le reparto una carta mas al usuario , doblo su apuesta y haago que se plante.
+* **Route : /dobla/{id_blackjack}/{token}/{rondaJugador}:** Le reparto una carta mas al usuario , doblo su apuesta y hago que se plante.
 * **Route : /apostarBJ/{id_blackjack}/{token}/{ronda}/{creditos}:** El usuario apuesta x créditos en una partida .
 * **Route : /contarCartas/{id_blackjack}/{token}:** Cuento las cartas del usuario .
 * **Route : /contarCartasIa/{id_blackjack}:** Cuento las cartas de la maquina .
