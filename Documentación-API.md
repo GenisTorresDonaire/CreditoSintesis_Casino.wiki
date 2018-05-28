@@ -1,10 +1,10 @@
 # Usuario
 **Rutas:**
 * **Route /login/{usuario}/{password}:** Se encarga de comprobar si el usuario y password son correctos.
+* **Route /creditos/{token}:** Obtención de los creditos del usuario.
 
 ***
 # Ruleta
-* **Route /creditos/{token}:** Obtención de los creditos del usuario.
 * **Route /entrar_room/{id_ruleta}/{token}:** Comprobación de que en la sala cabe alguno mas, si es así el usuario podrá entrar.
 * **Route /obtener_apuestas/{id_ruleta}:** Se obtienen todas las apuestas de la ronda actual de la ruleta.
 * **Route /numero_random/{id_partida}:** Genera un numero aleatorio para obtener el numero que sera premiado en esa partida y esa ronda.
