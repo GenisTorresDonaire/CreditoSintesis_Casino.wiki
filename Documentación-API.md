@@ -32,4 +32,4 @@
 * **Route : /rondaActual/{id_blackjack}:**  Devuelvo la ronda en la que se encuentra la partida.
 * **Route : /rondaJugador/{id_blackjack}/{token}:** Devuelvo la ronda en la que se encuentra el jugador.
 * **Route : /turnos/{id_blackjack}/{listaLength}/{ronda}:** Compruebo si es el turno de la IA . 
-* **Route : :/ia/{id_blackjack}/{rondaJugador}** Lógica de la IA .
+* **Route : /ia/{id_blackjack}/{rondaJugador}** Lógica de la IA .
