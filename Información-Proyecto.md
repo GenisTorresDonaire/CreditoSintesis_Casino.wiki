@@ -1,7 +1,5 @@
-# Repositorios:
-
 ***
- 
+
 # Laravel (Copia Heroku)
 https://github.com/GenisTorresDonaire/CreditoSintesis_Casino
 
