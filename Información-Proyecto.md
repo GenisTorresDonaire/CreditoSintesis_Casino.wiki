@@ -1,5 +1,7 @@
-Welcome to the CreditoSintesis_Casino wiki!
+# Repositorios:
 
+***
+ 
 # Laravel (Copia Heroku)
 https://github.com/GenisTorresDonaire/CreditoSintesis_Casino
 
